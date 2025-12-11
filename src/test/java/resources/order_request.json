@@ -1,0 +1,9 @@
+{
+  "customer_id": "${customerId}",
+  "items": [
+    {
+      "product_id": "${productId}",
+      "quantity": "${quantity}"
+    }
+  ]
+}
